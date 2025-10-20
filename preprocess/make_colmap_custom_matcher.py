@@ -72,7 +72,8 @@ if __name__ == '__main__':
     parser.add_argument('--n_quad_matches_per_view', default=10, type=int)
     parser.add_argument('--n_loop_closure_match_per_view', default=5, type=int)
     parser.add_argument('--loop_matches', default=[], type=int) 
-    parser.add_argument('--n_gps_neighbours', default=25, type=int)
+    #parser.add_argument('--n_gps_neighbours', default=25, type=int)
+    parser.add_argument('--n_gps_neighbours', default=5, type=int)
     args = parser.parse_args()
 
 
